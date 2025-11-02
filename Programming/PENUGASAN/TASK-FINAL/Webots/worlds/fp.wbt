@@ -1,0 +1,29 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "../protos/ROBOT-FP.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.10512872866414354 0.03782906854365301 0.9937388550230793 2.4547915940733787
+  position 2.74564973327341 -2.040857539255327 0.5488799610732638
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+}
+ROBOT-FP {
+  translation 0.0297158 0.00148682 0.233947
+  rotation -0.05048341431891136 0.9987184884887629 -0.0035784954137248032 0.12462646590143552
+  controller "jalan"
+  battery [
+    0
+  ]
+  plasticColor 0.654902 0.654902 0.654902
+}

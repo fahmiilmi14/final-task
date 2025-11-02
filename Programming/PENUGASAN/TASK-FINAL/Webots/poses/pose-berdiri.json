@@ -1,0 +1,37 @@
+{
+  "name": "berdiri",
+  "description": "Pose berdiri stabil untuk urutan joint custom",
+  "pose_group": [
+    {
+      "nama": "berdiri", 
+      "pose": [
+        {
+          "nama": "berdiri", 
+          "posisi": [
+            0.0, 0.0,      
+            
+            0.0, 0.0,     
+            0.0, 0.0,     
+            0.0, 0.0,     
+
+            
+            0.0, 0.0,     
+            0.0, 0.0,    
+
+            
+            -0.1, -0.1,   
+
+            
+            0.2, 0.2,     
+
+            
+            -0.1, -0.1,   
+
+            
+            0.0, 0.0      
+          ]
+        }
+      ]
+    }
+  ]
+}
